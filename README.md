@@ -1,3 +1,5 @@
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=SHUSHU010829&theme=0)](https://git-wrapped.com/profiles/SHUSHU010829)
+
 <h1>Hey there 🐕</h1>
 
 I'm SHUSHU, a front-end developer based in Taiwan.
